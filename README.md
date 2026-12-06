@@ -15,6 +15,9 @@ Public collection of reusable AI agent skills. Each lives in `skills/<name>/SKIL
 - [managing-cloud-costs](skills/managing-cloud-costs/SKILL.md): Use when selecting infrastructure, estimating CI/CD costs, scaling servers or controlling cloud spend.
 - [responding-to-incidents](skills/responding-to-incidents/SKILL.md): Use when investigating failed deployments, outages, security incidents, degraded service or recurring operational failures.
 
+## Workstation maintenance
+- [cleaning-developer-workstations](skills/cleaning-developer-workstations/SKILL.md): Approval-gated Windows/WSL disk audit, stale build and cache cleanup, and measured recovery.
+
 ## Creative production
 - [drawing-cartoon-characters](skills/drawing-cartoon-characters/SKILL.md): Individual transparent animation assets, character consistency, walk cycles and lip-sync.
 
