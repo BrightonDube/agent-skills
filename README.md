@@ -21,5 +21,8 @@ Public collection of reusable AI agent skills. Each lives in `skills/<name>/SKIL
 ## Creative production
 - [drawing-cartoon-characters](skills/drawing-cartoon-characters/SKILL.md): Individual transparent animation assets, character consistency, walk cycles and lip-sync.
 
+## Social publishing
+- [publishing-social-media](skills/publishing-social-media/SKILL.md): Prepare and verify approved native media and posts across social accounts.
+
 ## Status
 Initial drafts; independent agent pressure testing and live deployment validation pending. Skill instructions do not grant authority to spend money or deploy.
