@@ -21,6 +21,8 @@ Public collection of reusable AI agent skills. Each lives in `skills/<name>/SKIL
 ## Creative production
 - [drawing-cartoon-characters](skills/drawing-cartoon-characters/SKILL.md): Individual transparent animation assets, character consistency, walk cycles and lip-sync.
 
+- [animating-2d-character-shorts](skills/animating-2d-character-shorts/SKILL.md): Witty zero-credit 2D character Shorts (solo or two characters facing each other) with Rhubarb lip-sync, local TTS, captions and music; mandatory script passes and Cut 1 -> review -> Cut 2.
+
 ## Social publishing
 - [publishing-social-media](skills/publishing-social-media/SKILL.md): Prepare and verify approved native media and posts across social accounts.
 
